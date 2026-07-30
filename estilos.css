@@ -46,11 +46,6 @@
     background-color: rgba(255, 255, 255, 0.15);
     border-radius: 4px;
 }
-
-img{
-    width: 150px;
-    height: 120px;
-}
 .tercero{
     background-color: aqua;
 }
@@ -127,22 +122,6 @@ li{
     border-radius: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 /*el resto*/
-.segundo{
-     background-image: url(img/fondo2.jpg.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  width: 50%;
-  height: 100vh;
-}
-.fondo_3{
-   background-image: url(img/fondo2.jpg.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  width: 50%;
-  height: 100vh;
-}
 form {
     border: 2px solid #333;   /* Dibuja el borde (grosor, estilo y color) */
     padding: 20px;            /* Espacio interno para que el texto no toque las líneas */
@@ -170,4 +149,53 @@ button:hover{
     color: black;
     transform: scale(1.1);
     border-radius: 0 25px 0 25px;
+}
+/*de la seccion de servicios*/
+.contenedor_de_presentacion {
+     background-image: url(img/fondo2.jpg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 50%;
+  height: 100vh;
+    display: flex;
+    flex-direction: row;            /* Esto los obliga a ponerse lado a lado */
+    justify-content: space-between; /* Separa el texto de la imagen */
+    align-items: center;            /* Los centra verticalmente */
+    padding: 50px 10%;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 40px;
+}
+
+.texto_de_informacion {
+    width: 50%;                     
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.fotografia_de_presentacion {
+    width: 40%;                   
+    display: flex;
+    justify-content: center;
+}
+
+/* Evita que la imagen se estire o se salga de su espacio */
+.fotografia_de_presentacion img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+/*de detalles*/
+.fondo_3{
+background-image: url(img/fondo2.jpg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 50%;
+  height: 100vh;
 }
